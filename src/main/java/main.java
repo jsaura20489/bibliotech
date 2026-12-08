@@ -15,7 +15,7 @@ public class main {
 
     static final String URL = "jdbc:mysql://localhost:3306/bibliotech";
     static final String USER = "root";
-    static final String PASSWORD = "putosql67";
+    static final String PASSWORD = "KeepCalm21.";
 
     public static Connection conectar() throws SQLException {
         return DriverManager.getConnection(URL, USER, PASSWORD);
